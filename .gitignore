@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Tests / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.jupytext.py
+
+# Kaggle credentials and local config
+.kaggle/
+kaggle.json
+
+# Competition data (not redistributed)
+data/**
+!data/README.md
+train.csv
+test.csv
+sample_submission.csv
+
+# Generated prediction / stack artifacts
+outputs/
+outputs_*/
+**/outputs_*/
+*.npy
+*.npz
+*.parquet
+oof_*.csv
+test_*.csv
+submission*.csv
+*_oof.csv
+*_test.csv
+
+# Local logs and scratch
+*.log
+tmp/
+scratch/
+
+# OS/editor
+.vscode/
+.idea/
+*.swp

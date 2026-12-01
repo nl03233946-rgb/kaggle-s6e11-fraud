@@ -1,0 +1,12 @@
+version,idea,nested_oof,public_auc,private_auc,outcome
+V3,first wide public-OOF stack,0.952398,0.95245,,baseline
+V4,source filtering and cluster candidates,,,,"exploration; not selected"
+V5,more members with memory pressure,0.952375,,,superseded
+V6-80,80 public members and low-RAM settings,0.952421,,,stable
+V7,new target-encoded base members,0.95231,,,no gain
+V8,neural tabular members,0.95233,,,no gain
+V9,more variants and sources,0.95228,,,no gain
+V10,cap 140 and pinned LM sources,,~0.9525,,small gain
+V11,source-level rank means + non-negative logistic + candidate top-3,0.952594185,0.95306,0.94877,final CV-safe submission
+V12,rank blend with external ladder CV file,0.95266,0.95379,,not used
+V13,TabM-style neural token model plus gate,0.940224,,,gate FAIL; fallback to V11

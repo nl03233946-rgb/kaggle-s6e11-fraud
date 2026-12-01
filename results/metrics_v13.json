@@ -1,0 +1,37 @@
+{
+  "baseline_oof_auc": 0.9526059525782171,
+  "baseline_test_mean": 0.5000016667555603,
+  "candidate_full_oof_auc": 0.9526059525782171,
+  "candidate_weight_new": 0.0,
+  "candidate_weight_v11": 1.0,
+  "chosen": "v11_baseline",
+  "chosen_file": "outputs_v13/submission_v13_baseline.csv",
+  "data_dir": "/kaggle/input/competitions/playground-series-s6e11",
+  "gate": false,
+  "gate_reason": "new AUC 0.940224 < 0.950000; nested gain -0.00002104 <= 0.00002000",
+  "max_corr": 0.995,
+  "min_gain": 2e-05,
+  "min_new_auc": 0.95,
+  "n_folds": 5,
+  "nested_gain": -2.1037451637173632e-05,
+  "nested_oof_auc": 0.95258491512658,
+  "nested_weights": [
+    0.95,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "new_oof_auc": 0.9402236702260791,
+  "new_test_mean": 0.5000016667555603,
+  "rank_correlation": 0.8665351227455634,
+  "seeds": [
+    42
+  ],
+  "test_rows": 299984,
+  "train_rows": 699960,
+  "variants": [
+    "te",
+    "raw"
+  ]
+}

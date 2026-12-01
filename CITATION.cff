@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the Kaggle competition."
+title: "Kaggle Playground S6E11 — Credit Card Fraud: A CV-Safe Stacking Retrospective"
+abstract: >-
+  A cleaned, output-free collection of notebooks from Kaggle Playground Series
+  S6E11, including feature engineering, model benchmarking, public-OOF
+  stacking, a strict submission gate, and a negative neural-diversity result.
+  Final submission: V11 baseline with public AUC 0.95306 and private AUC
+  0.94877.
+authors:
+  - family-names: Liu
+    given-names: Stella
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - kaggle
+  - fraud-detection
+  - tabular-data
+  - stacking
+  - roc-auc
+  - playground-series
