@@ -6,6 +6,7 @@ stacking → a strict gate that keeps a weak model out of the final submission.
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Kaggle](https://img.shields.io/badge/Kaggle-Playground%20S6E11-20BEFF)
+[![tests](https://github.com/nl03233946-rgb/kaggle-s6e11-fraud/actions/workflows/tests.yml/badge.svg)](https://github.com/nl03233946-rgb/kaggle-s6e11-fraud/actions/workflows/tests.yml)
 
 > **Final result:** public **0.95306** · private **0.94877** · rank **642 / 3768
 > (top 17.0%)**.
